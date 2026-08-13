@@ -16,7 +16,7 @@ Technical choices for components:
 Docker (Windows, Linux, MacOS)
 ------
 
-- run ``docker build --tag image_comparator:1.0 .`` to build the image
+- r un ``docker build --tag image_comparator:1.0 .`` to build the image
 - run ``docker run -it image_comparator:1.0`` to start the container. It will provide a command line shell inside the container
 - run ``docker run -it image_comparator:1.0`` to start the container
 - run ``python image_comparator.py images.csv`` to run image comparison on sample images provided in 'images' folder
